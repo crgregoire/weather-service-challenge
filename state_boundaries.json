@@ -1,0 +1,359 @@
+{
+  "AK": {
+    "name": "Alaska",
+    "min_lat": 52.5964,
+    "max_lat": 71.5232,
+    "min_lng": -169.9146,
+    "max_lng": -129.993
+  },
+  "AL": {
+    "name": "Alabama",
+    "min_lat": 30.1463,
+    "max_lat": 35.0041,
+    "min_lng": -88.4743,
+    "max_lng": -84.8927
+  },
+  "AR": {
+    "name": "Arkansas",
+    "min_lat": 33.0075,
+    "max_lat": 36.4997,
+    "min_lng": -94.6198,
+    "max_lng": -89.6594
+  },
+  "AZ": {
+    "name": "Arizona",
+    "min_lat": 31.3325,
+    "max_lat": 37.0004,
+    "min_lng": -114.8126,
+    "max_lng": -109.0475
+  },
+  "CA": {
+    "name": "California",
+    "min_lat": 32.5121,
+    "max_lat": 42.0126,
+    "min_lng": -124.6509,
+    "max_lng": -114.1315
+  },
+  "CO": {
+    "name": "Colorado",
+    "min_lat": 36.9949,
+    "max_lat": 41.0006,
+    "min_lng": -109.0489,
+    "max_lng": -102.0424
+  },
+  "CT": {
+    "name": "Connecticut",
+    "min_lat": 40.9509,
+    "max_lat": 42.0511,
+    "min_lng": -73.7272,
+    "max_lng": -71.7874
+  },
+  "DC": {
+    "name": "District of Columbia",
+    "min_lat": 38.79164435,
+    "max_lat": 39.031386,
+    "min_lng": -77.11979522,
+    "max_lng": -76.867218
+  },
+  "DE": {
+    "name": "Delaware",
+    "min_lat": 38.4482,
+    "max_lat": 39.8296,
+    "min_lng": -75.7919,
+    "max_lng": -74.8526
+  },
+  "FL": {
+    "name": "Florida",
+    "min_lat": 24.3959,
+    "max_lat": 31.0035,
+    "min_lng": -87.6256,
+    "max_lng": -79.8198
+  },
+  "GA": {
+    "name": "Georgia",
+    "min_lat": 30.3575,
+    "max_lat": 34.9996,
+    "min_lng": -85.6082,
+    "max_lng": -80.696
+  },
+  "HI": {
+    "name": "Hawaii",
+    "min_lat": 18.71,
+    "max_lat": 22.3386,
+    "min_lng": -160.3922,
+    "max_lng": -154.6271
+  },
+  "IA": {
+    "name": "Iowa",
+    "min_lat": 40.3622,
+    "max_lat": 43.5008,
+    "min_lng": -96.6357,
+    "max_lng": -90.1538
+  },
+  "ID": {
+    "name": "Idaho",
+    "min_lat": 41.9881,
+    "max_lat": 49.0009,
+    "min_lng": -117.243,
+    "max_lng": -111.0435
+  },
+  "IL": {
+    "name": "Illinois",
+    "min_lat": 36.9701,
+    "max_lat": 42.5083,
+    "min_lng": -91.5131,
+    "max_lng": -87.4952
+  },
+  "IN": {
+    "name": "Indiana",
+    "min_lat": 37.7717,
+    "max_lat": 41.7606,
+    "min_lng": -88.0991,
+    "max_lng": -84.7849
+  },
+  "KS": {
+    "name": "Kansas",
+    "min_lat": 36.993,
+    "max_lat": 40.0031,
+    "min_lng": -102.0518,
+    "max_lng": -94.5884
+  },
+  "KY": {
+    "name": "Kentucky",
+    "min_lat": 36.4971,
+    "max_lat": 39.1477,
+    "min_lng": -89.5712,
+    "max_lng": -81.9649
+  },
+  "LA": {
+    "name": "Louisiana",
+    "min_lat": 28.9286,
+    "max_lat": 33.0195,
+    "min_lng": -94.0432,
+    "max_lng": -88.8171
+  },
+  "MA": {
+    "name": "Massachusetts",
+    "min_lat": 41.2373,
+    "max_lat": 42.8868,
+    "min_lng": -73.5082,
+    "max_lng": -69.9284
+  },
+  "MD": {
+    "name": "Maryland",
+    "min_lat": 37.8867,
+    "max_lat": 39.7231,
+    "min_lng": -79.4877,
+    "max_lng": -75.0489
+  },
+  "ME": {
+    "name": "Maine",
+    "min_lat": 43.0795,
+    "max_lat": 47.4597,
+    "min_lng": -71.0841,
+    "max_lng": -66.9493
+  },
+  "MI": {
+    "name": "Michigan",
+    "min_lat": 41.6961,
+    "max_lat": 48.3061,
+    "min_lng": -90.4183,
+    "max_lng": -82.1229
+  },
+  "MN": {
+    "name": "Minnesota",
+    "min_lat": 43.4994,
+    "max_lat": 49.3844,
+    "min_lng": -97.2392,
+    "max_lng": -89.4914
+  },
+  "MO": {
+    "name": "Missouri",
+    "min_lat": 35.9957,
+    "max_lat": 40.6136,
+    "min_lng": -95.7731,
+    "max_lng": -89.0991
+  },
+  "MS": {
+    "name": "Mississippi",
+    "min_lat": 30.1739,
+    "max_lat": 34.9961,
+    "min_lng": -91.655,
+    "max_lng": -88.0979
+  },
+  "MT": {
+    "name": "Montana",
+    "min_lat": 44.3574,
+    "max_lat": 49.0011,
+    "min_lng": -116.0501,
+    "max_lng": -104.0395
+  },
+  "NC": {
+    "name": "North Carolina",
+    "min_lat": 33.8423,
+    "max_lat": 36.5881,
+    "min_lng": -84.3219,
+    "max_lng": -75.4606
+  },
+  "ND": {
+    "name": "North Dakota",
+    "min_lat": 45.9351,
+    "max_lat": 49.0006,
+    "min_lng": -104.0489,
+    "max_lng": -96.5544
+  },
+  "NE": {
+    "name": "Nebraska",
+    "min_lat": 39.9999,
+    "max_lat": 43.0017,
+    "min_lng": -104.0535,
+    "max_lng": -95.3083
+  },
+  "NH": {
+    "name": "New Hampshire",
+    "min_lat": 42.697,
+    "max_lat": 45.3053,
+    "min_lng": -72.5572,
+    "max_lng": -70.6106
+  },
+  "NJ": {
+    "name": "New Jersey",
+    "min_lat": 38.9288,
+    "max_lat": 41.3574,
+    "min_lng": -75.5593,
+    "max_lng": -73.8916
+  },
+  "NM": {
+    "name": "New Mexico",
+    "min_lat": 31.3322,
+    "max_lat": 37.0004,
+    "min_lng": -109.0502,
+    "max_lng": -103.002
+  },
+  "NV": {
+    "name": "Nevada",
+    "min_lat": 35.0024,
+    "max_lat": 42.0024,
+    "min_lng": -120.0064,
+    "max_lng": -114.0396
+  },
+  "NY": {
+    "name": "New York",
+    "min_lat": 40.4961,
+    "max_lat": 45.0159,
+    "min_lng": -79.7622,
+    "max_lng": -71.7775
+  },
+  "OH": {
+    "name": "Ohio",
+    "min_lat": 38.4032,
+    "max_lat": 41.9773,
+    "min_lng": -84.8203,
+    "max_lng": -80.5187
+  },
+  "OK": {
+    "name": "Oklahoma",
+    "min_lat": 33.6159,
+    "max_lat": 37.0023,
+    "min_lng": -103.0024,
+    "max_lng": -94.4307
+  },
+  "OR": {
+    "name": "Oregon",
+    "min_lat": 41.9921,
+    "max_lat": 46.2991,
+    "min_lng": -124.7033,
+    "max_lng": -116.4635
+  },
+  "PA": {
+    "name": "Pennsylvania",
+    "min_lat": 39.7198,
+    "max_lat": 42.2699,
+    "min_lng": -80.5243,
+    "max_lng": -74.6895
+  },
+  "RI": {
+    "name": "Rhode Island",
+    "min_lat": 41.1463,
+    "max_lat": 42.0188,
+    "min_lng": -71.9041,
+    "max_lng": -71.0541
+  },
+  "SC": {
+    "name": "South Carolina",
+    "min_lat": 32.0453,
+    "max_lat": 35.2075,
+    "min_lng": -83.3588,
+    "max_lng": -78.4836
+  },
+  "SD": {
+    "name": "South Dakota",
+    "min_lat": 42.4772,
+    "max_lat": 45.9435,
+    "min_lng": -104.0529,
+    "max_lng": -96.438
+  },
+  "TN": {
+    "name": "Tennessee",
+    "min_lat": 34.9884,
+    "max_lat": 36.6871,
+    "min_lng": -90.3131,
+    "max_lng": -81.6518
+  },
+  "TX": {
+    "name": "Texas",
+    "min_lat": 25.8419,
+    "max_lat": 36.5008,
+    "min_lng": -106.6168,
+    "max_lng": -93.5074
+  },
+  "UT": {
+    "name": "Utah",
+    "min_lat": 36.9982,
+    "max_lat": 41.9993,
+    "min_lng": -114.0504,
+    "max_lng": -109.0462
+  },
+  "VA": {
+    "name": "Virginia",
+    "min_lat": 36.5427,
+    "max_lat": 39.4659,
+    "min_lng": -83.6753,
+    "max_lng": -74.9707
+  },
+  "VT": {
+    "name": "Vermont",
+    "min_lat": 42.7289,
+    "max_lat": 45.0153,
+    "min_lng": -73.4381,
+    "max_lng": -71.4949
+  },
+  "WA": {
+    "name": "Washington",
+    "min_lat": 45.5439,
+    "max_lat": 49.0027,
+    "min_lng": -124.8679,
+    "max_lng": -116.9165
+  },
+  "WI": {
+    "name": "Wisconsin",
+    "min_lat": 42.4954,
+    "max_lat": 47.31,
+    "min_lng": -92.8564,
+    "max_lng": -86.2523
+  },
+  "WV": {
+    "name": "West Virginia",
+    "min_lat": 37.1953,
+    "max_lat": 40.6338,
+    "min_lng": -82.6392,
+    "max_lng": -77.731
+  },
+  "WY": {
+    "name": "Wyoming",
+    "min_lat": 40.9986,
+    "max_lat": 44.9998,
+    "min_lng": -111.0539,
+    "max_lng": -104.0556
+  }
+}
